@@ -1,0 +1,5 @@
+# Cache dirs
+__pycache__/
+round1/
+round2/
+round3/
